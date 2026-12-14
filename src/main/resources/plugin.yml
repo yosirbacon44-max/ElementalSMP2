@@ -1,0 +1,19 @@
+
+name: ElementalSMP2
+version: '1.0'
+main: me.elemental.smp.ElementalSMP2
+api-version: '1.21.11'
+author: Sebby
+description: Four elements, unique powers and elemental energy.
+
+commands:
+  element:
+    description: View your elemental profile
+    usage: /element
+    aliases:
+      - elements
+
+permissions:
+  elementalsmp.admin:
+    description: Access the Elemental SMP admin panel
+    default: op
